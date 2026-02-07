@@ -1,0 +1,491 @@
+/* RESET */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* GOOGLE FONT */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
+
+/* GLOBAL FONT SETTINGS */
+p,
+button,
+li,
+h1,
+h2,
+h3,
+h4,
+span,
+b {
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+}
+
+button,
+input {
+    outline: none;
+}
+
+/* ROOT VARIABLES (RESPONSIVE) */
+:root {
+    /* BORDER FIX — to‘g‘rilandi */
+    --border-1: 1px solid black;
+
+    /* COLOR VARIABLES */
+    --primary-color: #2563eb;
+    --white: #ffffff;
+    --black: #000000;
+
+    /* RESPONSIVE FONT-SIZES */
+    --font-size-16: clamp(14px, 1.2vw, 16px);
+    --font-size-18: clamp(15px, 1.4vw, 18px);
+    --font-size-20: clamp(16px, 1.6vw, 20px);
+    --font-size-25: clamp(18px, 2vw, 25px);
+    --font-size-30: clamp(22px, 2.5vw, 30px);
+    --font-size-35: clamp(26px, 3vw, 35px);
+    --font-size-40: clamp(30px, 3.5vw, 40px);
+    --font-size-45: clamp(34px, 4vw, 45px);
+    --font-size-50: clamp(38px, 4.5vw, 50px);
+    --font-size-55: clamp(42px, 5vw, 55px);
+    --font-size-60: clamp(46px, 6vw, 60px);
+
+    /* FONT WEIGHTS (tartiblangan / to‘g‘ri) */
+    --font-weight-100: 100;
+    --font-weight-200: 200;
+    --font-weight-300: 300;
+    --font-weight-400: 400;
+    --font-weight-500: 500;
+    --font-weight-600: 600;
+    --font-weight-700: 700;
+    --font-weight-800: 800;
+    --font-weight-900: 900;
+
+    /* RESPONSIVE GAP */
+    --gap-10: clamp(6px, 1vw, 10px);
+    --gap-20: clamp(12px, 2vw, 20px);
+    --gap-30: clamp(18px, 3vw, 30px);
+    --gap-40: clamp(24px, 4vw, 40px);
+    --gap-50: clamp(30px, 5vw, 50px);
+}
+
+/* CURSOR POINTER */
+button,
+i,
+svg,
+li {
+    cursor: pointer;
+}
+
+/* LINK STYLES RESET */
+a {
+    text-decoration: none;
+
+}
+
+/* MAX WIDTH */
+.max-width {
+    max-width: 1300px;
+    margin: auto;
+    transition: all 0.3s ease;
+}
+
+.max-wid {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* DISPLAY HELPERS */
+.display-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.flex-wrap {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.none {
+    display: none;
+}
+
+.block {
+    display: block;
+}
+
+
+
+.gap-10 {
+    gap: var(--gap-10);
+}
+
+.gap-20 {
+    gap: var(--gap-20);
+}
+
+.gap-30 {
+    gap: var(--gap-30);
+}
+
+.gap-40 {
+    gap: var(--gap-40);
+}
+
+.gap-50 {
+    gap: var(--gap-50);
+}
+
+.font-16 {
+    font-size: var(--font-size-16);
+}
+
+.font-18 {
+    font-size: var(--font-size-18);
+}
+
+.font-20 {
+    font-size: var(--font-size-20);
+}
+
+.font-25 {
+    font-size: var(--font-size-25);
+}
+
+.font-30 {
+    font-size: var(--font-size-30);
+}
+
+.font-35 {
+    font-size: var(--font-size-35);
+}
+
+.font-40 {
+    font-size: var(--font-size-40);
+}
+
+.font-45 {
+    font-size: var(--font-size-45);
+}
+
+.font-50 {
+    font-size: var(--font-size-50);
+}
+
+.font-55 {
+    font-size: var(--font-size-55);
+}
+
+.font-60 {
+    font-size: var(--font-size-60);
+}
+
+.font-weight-100 {
+    font-weight: var(--font-weight-100);
+}
+
+.font-weight-200 {
+    font-weight: var(--font-weight-200);
+}
+
+.font-weight-300 {
+    font-weight: var(--font-weight-300);
+}
+
+.font-weight-400 {
+    font-weight: var(--font-weight-400);
+}
+
+.font-weight-500 {
+    font-weight: var(--font-weight-500);
+}
+
+.font-weight-600 {
+    font-weight: var(--font-weight-600);
+}
+
+.font-weight-700 {
+    font-weight: var(--font-weight-700);
+}
+
+.font-weight-800 {
+    font-weight: var(--font-weight-800);
+}
+
+.font-weight-900 {
+    font-weight: var(--font-weight-900);
+}
+
+.color-primary {
+    color: var(--primary-color);
+}
+
+.color-white {
+    color: var(--white);
+}
+
+.baground-primary {
+    background-color: var(--primary-color);
+}
+
+.baground-white {
+    background-color: var(--white);
+}
+
+.baground-black {
+    background-color: var(--black);
+}
+
+.baground-transparent {
+    background-color: transparent;
+}
+
+.flex-column {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ? lebrary end */
+
+/* ? container */
+
+.continer {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+}
+
+/* ? header */
+
+header {
+    background-color: var(--white);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px 2px;
+
+    & ul {
+
+        list-style: none;
+    }
+
+    & .btn {
+        padding: 10px 20px;
+        background-color: aliceblue;
+        color: var(--primary-color);
+        border: none;
+        border-radius: 25px;
+        font-size: var(--font-size-18);
+        font-weight: var(--font-weight-500);
+
+    }
+
+    & button {
+        padding: 10px 20px;
+        background-color: var(--primary-color);
+        color: var(--white);
+        border: none;
+        border-radius: 25px;
+        font-size: var(--font-size-18);
+        font-weight: var(--font-weight-500);
+    }
+
+    & li:hover {
+        color: var(--primary-color);
+        border-bottom: 1px solid var(--primary-color);
+        transition: all 0.3s ease;
+    }
+
+
+
+}
+
+.btn:hover {
+    background-color: var(--primary-color);
+    color: var(--white);
+    transition: all 0.3s ease;
+}
+
+.btn {
+    padding: 10px 20px;
+    background-color: aliceblue;
+    color: var(--primary-color);
+    border: none;
+    border-radius: 25px;
+    font-size: var(--font-size-18);
+    font-weight: var(--font-weight-500);
+
+}
+
+/* ? header end */
+
+/* ? home */
+
+.home {
+    margin-top: 150px;
+
+    & .button {
+        padding: 10px 20px;
+        background-color: var(--primary-color);
+        color: var(--white);
+        border: none;
+        border-radius: 25px;
+        font-size: var(--font-size-18);
+        font-weight: var(--font-weight-500);
+        transition: all 0.3s ease;
+    }
+
+    & h1 {
+        font-size: var(--font-size-40);
+        font-weight: var(--font-weight-600);
+        color: var(--black);
+        margin-top: 20px;
+        transition: all 0.3s ease;
+    }
+}
+
+.rasim1 {
+    max-width: 400px;
+    max-height: 400px;
+    border-radius: 20px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.width {
+    width: 300px;
+    height: 100px;
+}
+
+.img {
+    max-width: 100px;
+    max-height: 100px;
+    border-radius: 20px;
+    width: 100%;
+    height: 100%;
+}
+
+/* ? home end */
+
+/* ? footer */
+
+.footer {
+    margin-top: 50px;
+}
+/* ? media qismi — TO'LIQ VA TO'G'RILANGAN */
+
+@media (max-width: 900px) {
+    /* 1. Umumiy sozlamalar */
+    .display-flex {
+        flex-direction: column !important;
+        align-items: center;
+        text-align: center;
+    }
+
+    /* 2. Header va Mobil Menyu */
+    header .max-wid {
+        position: relative;
+        padding: 10px 0;
+    }
+
+    /* Elementlarni yashirish */
+    header ul, 
+    header div:has(> .btn) { 
+        display: none !important; 
+    }
+
+    /* Menyu ochilganda (JS orqali .active klassi qo'shiladi) */
+    header.active ul {
+        display: flex !important;
+        flex-direction: column;
+        gap: 15px;
+        margin: 20px 0;
+    }
+
+    header.active div:has(> .btn) {
+        display: flex !important;
+        flex-direction: column;
+        gap: 10px;
+        padding-bottom: 10px;
+    }
+
+    /* Menyu ikonkasini ko'rsatish */
+    .menu-icon {
+        display: block !important;
+        font-size: 32px;
+        cursor: pointer;
+        color: var(--primary-color);
+        position: absolute;
+        right: 15px;
+        top: 15px;
+    }
+
+    /* 3. Home qismi - Rasm tepada, kontent markazda */
+    .home {
+        margin-top: 120px; /* Headerdan masofa */
+    }
+
+    .home .max-wid {
+        flex-direction: column !important;
+        align-items: center;
+    }
+
+    .home .flex-column {
+        width: 85% !important; /* Kenglikni biroz kichraytirdik */
+        margin: 0 auto;
+        align-items: center;
+        text-align: center;
+    }
+
+    /* Buttonlar qatori */
+    .home .flex-column > div {
+        display: flex;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    /* Rasmni tepaga chiqarish va formatlash */
+    .rasim1 {
+        order: -1; 
+        width: 90% !important;
+        max-width: 450px;
+        height: auto !important;
+        aspect-ratio: 1 / 1; /* Kvadrat shaklini saqlash */
+        object-fit: cover;
+        margin-bottom: 30px;
+        border-radius: 20px;
+    }
+
+    /* 4. Footer - Rasmlar siqilishini to'xtatish */
+    .footer {
+        gap: 30px !important;
+    }
+
+    .footer .width {
+        width: 90% !important;
+        height: auto !important;
+        flex-direction: row !important; /* Rasm va matn yonma-yon */
+        justify-content: flex-start;
+        text-align: left;
+    }
+
+    .footer .img {
+        width: 80px !important;
+        height: 80px !important;
+        min-width: 80px;
+        object-fit: cover;
+        border-radius: 12px;
+    }
+}
+
+/* Desktopda ikonkani yashirish */
+@media (min-width: 901px) {
+    .menu-icon {
+        display: none !important;
+    }
+}
